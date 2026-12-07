@@ -1,50 +1,513 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sibendra Subedi | Computer Engineer & Entrepreneur</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sibendra Subedi | Managing Director at CSC Global • Computer Engineer & MBA</title>
+  <meta name="description" content="Official personal website and digital contact card of Sibendra Subedi — Managing Director at CSC Global Kamaladi, Computer Engineer & MBA based in Kathmandu, Nepal." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: #fafafa;
-      color: #222;
-      max-width: 680px;
-      margin: 60px auto;
-      padding: 0 20px;
-      line-height: 1.7;
-    }
-    h1 { font-size: 2rem; margin-bottom: 5px; }
-    .subtitle { color: #555; font-size: 1.1rem; margin-bottom: 25px; }
-    .card {
-      background: #fff;
-      border: 1px solid #eaeaea;
-      border-radius: 10px;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
-    a { color: #0066cc; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
   </style>
 </head>
-<body>
-  <h1>Sibendra Subedi</h1>
-  <div class="subtitle">Computer Engineer • MBA • Managing Director at CSC Global</div>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 antialiased">
 
-  <div class="card">
-    <h3>About Me</h3>
-    <p>Based in Kathmandu, Nepal. I hold degrees in Computer Engineering and Business Administration (MBA). Currently leading <a href="https://csc.edu.np" target="_blank">CSC Global</a> in Kamaladi, guiding students toward international education opportunities.</p>
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/70 dark:border-slate-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-display font-bold text-lg tracking-tight text-slate-900 dark:text-white">
+        Sibendra<span class="text-blue-600">.</span>
+      </a>
+      
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-blue-600 dark:hover:text-blue-400 transition">About</a>
+        <a href="#experience" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Experience</a>
+        <a href="#education" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Education</a>
+        <a href="#travel" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Travel</a>
+        <a href="#contact" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Contact</a>
+        <a href="https://sibendrasubedi.com.np/finance" class="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 font-semibold bg-blue-50 dark:bg-blue-950/60 px-3 py-1.5 rounded-lg hover:bg-blue-100 dark:hover:bg-blue-900/60 transition">
+          <i class="fa-solid fa-grid-2 text-xs"></i> My Apps
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <!-- Mobile quick link for My Apps -->
+        <a href="https://sibendrasubedi.com.np/finance" class="md:hidden inline-flex items-center gap-1 text-xs font-semibold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 px-2.5 py-1.5 rounded-lg">
+          My Apps
+        </a>
+        <button id="themeToggle" title="Toggle Dark Mode" class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+          <i class="fa-solid fa-moon dark:hidden text-base"></i>
+          <i class="fa-solid fa-sun hidden dark:inline text-base text-amber-400"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-12">
+
+    <!-- HERO SECTION -->
+    <section class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200/80 dark:border-slate-800">
+      <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-8 text-center sm:text-left">
+        
+        <!-- Profile Photo -->
+        <div class="relative shrink-0">
+          <img 
+            src="profile.jpg" 
+            onerror="this.onerror=null; this.src='https://github.com/sibendrasubedi1996.png';" 
+            alt="Sibendra Subedi" 
+            class="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl object-cover ring-4 ring-blue-50 dark:ring-slate-800 shadow-md"
+          />
+          <span class="absolute -bottom-2 -right-2 bg-emerald-500 text-white text-[11px] font-semibold px-2.5 py-0.5 rounded-full shadow">
+            Kathmandu, NP
+          </span>
+        </div>
+
+        <!-- Name, Headline & Quick Actions -->
+        <div class="flex-1 space-y-3">
+          <div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+              Sibendra Subedi
+            </h1>
+            <p class="text-blue-600 dark:text-blue-400 font-semibold text-sm sm:text-base mt-1">
+              Managing Director at CSC Global, Kamaladi | Computer Engineer &amp; MBA
+            </p>
+          </div>
+
+          <p id="about" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+            Based in Kathmandu, Nepal, I lead CSC Global in Kamaladi, guiding students toward global higher education opportunities. With a background in Computer Engineering and an MBA, I blend technology, strategic management, and international education consulting to build impactful solutions.
+          </p>
+
+          <!-- Primary Action Buttons + Prominent QR Button -->
+          <div class="pt-3 flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
+            <button onclick="downloadVCard()" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm transition cursor-pointer">
+              <i class="fa-solid fa-address-card"></i> Save Contact
+            </button>
+            <a href="https://wa.me/9779851133312" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm transition">
+              <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+            </a>
+            <a href="tel:+9779851133312" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold text-sm px-4 py-2.5 rounded-xl transition">
+              <i class="fa-solid fa-phone"></i> Call
+            </a>
+            <a href="viber://chat?number=%2B9779851133312" class="inline-flex items-center gap-2 bg-purple-600/10 hover:bg-purple-600/20 text-purple-700 dark:text-purple-300 font-semibold text-sm px-4 py-2.5 rounded-xl transition">
+              <i class="fa-brands fa-viber"></i> Viber
+            </a>
+            <button onclick="openQRModal()" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 dark:bg-slate-100 dark:hover:bg-white text-white dark:text-slate-900 font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm transition cursor-pointer">
+              <i class="fa-solid fa-qrcode"></i> QR Code
+            </button>
+          </div>
+
+          <!-- Social Media Icons (Order: FB -> LinkedIn -> Insta -> GitHub -> CSC Global Logo) -->
+          <div class="pt-3 flex items-center justify-center sm:justify-start gap-3">
+            <!-- 1. Facebook -->
+            <a href="https://www.facebook.com/subedi.sibendra" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-[#1877F2] hover:text-white flex items-center justify-center text-slate-600 dark:text-slate-300 transition">
+              <i class="fa-brands fa-facebook-f text-base"></i>
+            </a>
+            <!-- 2. LinkedIn -->
+            <a href="https://www.linkedin.com/in/sibendra-subedi-7875a8171/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-[#0A66C2] hover:text-white flex items-center justify-center text-slate-600 dark:text-slate-300 transition">
+              <i class="fa-brands fa-linkedin-in text-base"></i>
+            </a>
+            <!-- 3. Instagram -->
+            <a href="https://www.instagram.com/sibendra_subedi/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-pink-600 hover:text-white flex items-center justify-center text-slate-600 dark:text-slate-300 transition">
+              <i class="fa-brands fa-instagram text-base"></i>
+            </a>
+            <!-- 4. GitHub -->
+            <a href="https://github.com/sibendrasubedi1996" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-900 dark:hover:bg-white dark:hover:text-slate-900 hover:text-white flex items-center justify-center text-slate-600 dark:text-slate-300 transition">
+              <i class="fa-brands fa-github text-base"></i>
+            </a>
+            <!-- 5. CSC Global Office Logo -->
+            <a href="https://csc.edu.np/csc-kamaladi-kathmandu/" target="_blank" rel="noopener" aria-label="CSC Global" title="CSC Global Kamaladi" class="h-10 px-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:ring-2 hover:ring-blue-600 flex items-center justify-center transition">
+              <img 
+                src="csc-logo.png" 
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" 
+                alt="CSC Global Logo" 
+                class="h-6 w-auto object-contain"
+              />
+              <span style="display:none;" class="items-center gap-1.5 text-xs font-extrabold tracking-tight text-blue-700 dark:text-blue-400">
+                <i class="fa-solid fa-building-columns"></i> CSC Global
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECT CONTACT DETAILS + EMBEDDED QR CARD -->
+    <section id="contact" class="space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+          <span class="w-2 h-6 bg-blue-600 rounded-full"></span> Contact &amp; Office Details
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Left 2 Columns: Contact Cards -->
+        <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Phone / WhatsApp / Viber -->
+          <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-medium text-slate-400 uppercase tracking-wider">Phone / WhatsApp / Viber</p>
+              <a href="tel:+9779851133312" class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white hover:text-blue-600 transition block mt-0.5">
+                +977 9851133312
+              </a>
+            </div>
+          </div>
+
+          <!-- Work Email -->
+          <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-medium text-slate-400 uppercase tracking-wider">Work Email</p>
+              <a href="mailto:sibendra@csc.edu.np" class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white hover:text-blue-600 transition block mt-0.5 truncate">
+                sibendra@csc.edu.np
+              </a>
+            </div>
+          </div>
+
+          <!-- Personal Email -->
+          <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-medium text-slate-400 uppercase tracking-wider">Personal Email</p>
+              <a href="mailto:sibendra39@gmail.com" class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white hover:text-blue-600 transition block mt-0.5 truncate">
+                sibendra39@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Office Website -->
+          <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-medium text-slate-400 uppercase tracking-wider">Office Website</p>
+              <a href="https://csc.edu.np/csc-kamaladi-kathmandu/" target="_blank" rel="noopener" class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white hover:text-blue-600 transition block mt-0.5 truncate">
+                csc.edu.np
+              </a>
+            </div>
+          </div>
+
+          <!-- Office Address -->
+          <div class="sm:col-span-2 bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex items-start justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <p class="text-xs font-medium text-slate-400 uppercase tracking-wider">Office Location</p>
+                <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white mt-0.5">
+                  CSC Global, 2nd Floor, IT Plaza, Kamaladi, Kathmandu, Nepal
+                </p>
+              </div>
+            </div>
+            <a href="https://maps.google.com/?q=IT+Plaza+Kamaladi+Kathmandu" target="_blank" rel="noopener" class="shrink-0 text-xs font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white px-3 py-2 rounded-lg transition">
+              Map <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Instant Scan QR Card -->
+        <div onclick="openQRModal()" class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex flex-col items-center justify-center text-center space-y-3 cursor-pointer hover:border-blue-500 transition group">
+          <div class="bg-white p-2.5 rounded-xl border border-slate-200 shadow-xs group-hover:scale-105 transition-transform">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=https://sibendrasubedi.com.np" alt="QR Code" class="w-32 h-32" />
+          </div>
+          <div>
+            <p class="text-sm font-bold text-slate-900 dark:text-white">Scan Digital Card</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Tap to enlarge QR</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section id="experience" class="space-y-4">
+      <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+        <span class="w-2 h-6 bg-blue-600 rounded-full"></span> Work Experience
+      </h2>
+
+      <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 space-y-8">
+        <!-- Role 1 -->
+        <div class="relative pl-6 border-l-2 border-blue-600 space-y-1.5">
+          <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-blue-600 ring-4 ring-blue-100 dark:ring-slate-800"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+              Managing Director / Owner
+            </h3>
+            <span class="text-xs font-semibold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 px-3 py-1 rounded-full w-fit">
+              Jan 2023 – Present
+            </span>
+          </div>
+          <p class="text-sm font-medium text-slate-700 dark:text-slate-300">
+            Kamaladi CSC Global • Kathmandu, Nepal
+          </p>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed pt-1">
+            Leading international student recruitment, institutional partnerships, team operations, and digital marketing strategies (SEO/SEM, social media, and brand campaigns) to connect Nepali students with top global universities.
+          </p>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-700 space-y-1.5">
+          <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-100 dark:ring-slate-800"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+              Director
+            </h3>
+            <span class="text-xs font-semibold text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full w-fit">
+              Sep 2017 – Dec 2022
+            </span>
+          </div>
+          <p class="text-sm font-medium text-slate-700 dark:text-slate-300">
+            Canadian Study Center • Kathmandu, Nepal
+          </p>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed pt-1">
+            Guided students in selecting suitable educational institutions, managed admissions and visa transitions to Canadian colleges and universities, oversaw branch operations, and organized educational fairs and webinars.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="space-y-4">
+      <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+        <span class="w-2 h-6 bg-blue-600 rounded-full"></span> Education
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- MBA -->
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between space-y-3">
+          <div>
+            <span class="inline-block text-xs font-semibold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60 px-2.5 py-1 rounded-md">
+              2024 – 2026
+            </span>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white mt-3">
+              Master of Business Administration (MBA)
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+              Phoenix College of Management
+            </p>
+          </div>
+          <p class="text-xs text-slate-400 flex items-center gap-1.5">
+            <i class="fa-solid fa-location-dot"></i> Kathmandu, Nepal
+          </p>
+        </div>
+
+        <!-- Bachelor -->
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between space-y-3">
+          <div>
+            <span class="inline-block text-xs font-semibold text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 px-2.5 py-1 rounded-md">
+              2017 – 2022
+            </span>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white mt-3">
+              Bachelor of Computer Engineering
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+              Nepal College of Information Technology (NCIT)
+            </p>
+          </div>
+          <p class="text-xs text-slate-400 flex items-center gap-1.5">
+            <i class="fa-solid fa-location-dot"></i> Kathmandu, Nepal
+          </p>
+        </div>
+
+        <!-- Diploma -->
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between space-y-3">
+          <div>
+            <span class="inline-block text-xs font-semibold text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 px-2.5 py-1 rounded-md">
+              2015 – 2016
+            </span>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white mt-3">
+              Diploma in Systems Technology
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+              Whitireia New Zealand (Computer Power Plus)
+            </p>
+          </div>
+          <p class="text-xs text-slate-400 flex items-center gap-1.5">
+            <i class="fa-solid fa-location-dot"></i> Christchurch, New Zealand
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAVEL & GLOBAL EXPOSURE -->
+    <section id="travel" class="space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+          <span class="w-2 h-6 bg-blue-600 rounded-full"></span> Countries Visited
+        </h2>
+        <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+          9 Countries • Study, Business &amp; Travel
+        </span>
+      </div>
+
+      <div class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200/80 dark:border-slate-800">
+        <div class="flex flex-wrap gap-2.5">
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇳🇿 New Zealand
+          </span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇨🇦 Canada
+          </span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇬🇧 United Kingdom (England &amp; Scotland)
+          </span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇫🇷 France
+          </span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇨🇭 Switzerland
+          </span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇮🇹 Italy
+          </span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇪🇸 Spain
+          </span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇩🇪 Germany
+          </span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 text-sm font-medium">
+            🇭🇰 Hong Kong
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEYOND WORK / INTERESTS -->
+    <section class="space-y-4">
+      <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+        <span class="w-2 h-6 bg-blue-600 rounded-full"></span> Interests &amp; Focus Areas
+      </h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/80 dark:border-slate-800 text-center space-y-1.5">
+          <i class="fa-solid fa-graduation-cap text-blue-600 text-lg"></i>
+          <p class="text-xs sm:text-sm font-semibold">Global Education</p>
+        </div>
+        <a href="https://sibendrasubedi.com.np/finance" class="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/80 dark:border-slate-800 hover:border-indigo-500 text-center space-y-1.5 transition">
+          <i class="fa-solid fa-code text-indigo-600 text-lg"></i>
+          <p class="text-xs sm:text-sm font-semibold">Tech &amp; My Apps</p>
+        </a>
+        <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/80 dark:border-slate-800 text-center space-y-1.5">
+          <i class="fa-solid fa-camera text-emerald-600 text-lg"></i>
+          <p class="text-xs sm:text-sm font-semibold">Photography</p>
+        </div>
+        <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/80 dark:border-slate-800 text-center space-y-1.5">
+          <i class="fa-solid fa-motorcycle text-amber-600 text-lg"></i>
+          <p class="text-xs sm:text-sm font-semibold">Touring &amp; Chess</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200/80 dark:border-slate-800 py-8 text-center text-xs text-slate-500 dark:text-slate-400">
+    <p>&copy; <span id="year"></span> Sibendra Subedi. All rights reserved.</p>
+    <p class="mt-1">sibendrasubedi.com.np</p>
+  </footer>
+
+  <!-- QR CODE MODAL -->
+  <div id="qrModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" onclick="closeQRModal(event)">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl max-w-xs w-full p-6 text-center space-y-4 shadow-xl border border-slate-200 dark:border-slate-800" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between">
+        <h3 class="font-bold text-base text-slate-900 dark:text-white">Scan Digital Card</h3>
+        <button onclick="document.getElementById('qrModal').classList.add('hidden'); document.getElementById('qrModal').classList.remove('flex');" class="text-slate-400 hover:text-slate-600 cursor-pointer">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <div class="bg-white p-3 rounded-2xl inline-block border border-slate-200">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https://sibendrasubedi.com.np" alt="QR Code for sibendrasubedi.com.np" class="w-48 h-48" />
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400">
+        Scan to open <strong class="text-slate-700 dark:text-slate-200">sibendrasubedi.com.np</strong> and save contact details.
+      </p>
+    </div>
   </div>
 
-  <div class="card">
-    <h3>Interests</h3>
-    <p>Motorcycle touring across Nepal, photography & videography, and online chess.</p>
-  </div>
+  <!-- SCRIPTS: vCard Download, Dark Mode, QR Modal -->
+  <script>
+    // Set Current Year
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-  <div class="card">
-    <h3>Contact</h3>
-    <p>Phone: +977 9851133312<br>
-    Office: 2nd Floor, IT Plaza, Kamaladi, Kathmandu</p>
-  </div>
+    // Dark Mode Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    // QR Modal Controls
+    function openQRModal() {
+      const modal = document.getElementById('qrModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function closeQRModal(e) {
+      if (e.target.id === 'qrModal') {
+        e.target.classList.add('hidden');
+        e.target.classList.remove('flex');
+      }
+    }
+
+    // One-Click vCard (.vcf) Generator
+    function downloadVCard() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'N:Subedi;Sibendra;;;',
+        'FN:Sibendra Subedi',
+        'ORG:CSC Global',
+        'TITLE:Managing Director',
+        'TEL;TYPE=CELL,VOICE,WHATSAPP:+9779851133312',
+        'EMAIL;TYPE=WORK,INTERNET:sibendra@csc.edu.np',
+        'EMAIL;TYPE=HOME,INTERNET:sibendra39@gmail.com',
+        'URL;TYPE=PERSONAL:https://sibendrasubedi.com.np',
+        'URL;TYPE=WORK:https://csc.edu.np/csc-kamaladi-kathmandu/',
+        'ADR;TYPE=WORK:;;2nd Floor, IT Plaza, Kamaladi;Kathmandu;;;Nepal',
+        'END:VCARD'
+      ].join('\n');
+
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Sibendra_Subedi.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
 </body>
 </html>
